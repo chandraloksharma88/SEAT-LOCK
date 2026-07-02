@@ -1,0 +1,6 @@
+{
+  "name": "Seat Lock",
+  "description": "Complete, modern, and SEO-friendly website for SEAT LOCK education consultancy. Search colleges, explore courses, and get free admission counseling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
